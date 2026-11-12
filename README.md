@@ -22,6 +22,8 @@ The preloaded sample has 12 titles, 44 copies and 60 recorded Qloo links.
 Browsing the sample makes no live provider calls. Live planning and AI actions
 consume limited allowances. Screening rights require separate confirmation.
 
+![FolioEcho Overview screenshot](docs/images/overview.svg)
+
 ## Run locally
 
 Requires **Node.js 24**.
